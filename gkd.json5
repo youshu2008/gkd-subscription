@@ -1,7 +1,7 @@
 {
   id: 72491583,
   name: "洪逾先生的GKD自用规则",
-  version: 9,
+  version: 10,
   author: "洪逾先生",
   updateUrl: "https://raw.githubusercontent.com/youshu2008/gkd-subscription/main/gkd.json5",
   checkUpdateUrl: "https://raw.githubusercontent.com/youshu2008/gkd-subscription/main/gkd.json5",
@@ -964,7 +964,6 @@
               matches: "Button[text=`开启青少年模式`] + * > Button[text!=null]",
             },
           ],
-          enable: false,
         },
         {
           key: 1,
@@ -1000,7 +999,6 @@
               snapshotUrls: "https://i.gkd.li/import/12675245",
             },
           ],
-          enable: false,
         },
         {
           key: 2,
@@ -1018,7 +1016,6 @@
             "https://i.gkd.li/import/12525387",
             "https://i.gkd.li/import/12525389",
           ],
-          enable: false,
         },
         {
           key: 3,
@@ -1046,7 +1043,6 @@
             "https://i.gkd.li/import/12534016",
             "https://i.gkd.li/import/13328599",
           ],
-          enable: false,
         },
         {
           key: 4,
@@ -1058,7 +1054,6 @@
             },
           ],
           snapshotUrls: "https://i.gkd.li/import/12749276",
-          enable: false,
         },
         {
           key: 5,
@@ -1070,7 +1065,6 @@
             },
           ],
           snapshotUrls: "https://i.gkd.li/import/12769137",
-          enable: false,
         },
         {
           key: 6,
@@ -1220,7 +1214,6 @@
             },
           ],
           snapshotUrls: "https://i.gkd.li/import/13379307",
-          enable: false,
         },
         {
           key: 15,
@@ -1235,7 +1228,6 @@
             },
           ],
           snapshotUrls: "https://i.gkd.li/import/13800207",
-          enable: false,
         },
         {
           key: 1,
@@ -1249,7 +1241,6 @@
               snapshotUrls: "https://i.gkd.li/i/14661956",
             },
           ],
-          enable: false,
         },
         {
           key: 7,
@@ -1263,7 +1254,6 @@
               snapshotUrls: "https://i.gkd.li/i/13256087",
             },
           ],
-          enable: false,
         },
         {
           key: 13,
@@ -1305,7 +1295,6 @@
               snapshotUrls: "https://i.gkd.li/i/18009276",
             },
           ],
-          enable: false,
         },
         {
           key: 14,
@@ -1318,7 +1307,6 @@
               snapshotUrls: "https://i.gkd.li/i/13379307",
             },
           ],
-          enable: false,
         },
         {
           key: 15,
@@ -1332,7 +1320,6 @@
               snapshotUrls: "https://i.gkd.li/i/13800207",
             },
           ],
-          enable: false,
         },
         {
           key: 16,
@@ -1346,7 +1333,6 @@
               snapshotUrls: "https://i.gkd.li/i/13996724",
             },
           ],
-          enable: false,
         },
         {
           key: 17,
@@ -1372,7 +1358,6 @@
               ],
             },
           ],
-          enable: false,
         },
         {
           key: 18,
@@ -1391,7 +1376,6 @@
               snapshotUrls: "https://i.gkd.li/i/14585377",
             },
           ],
-          enable: false,
         },
         {
           key: 19,
@@ -1414,7 +1398,6 @@
               ],
             },
           ],
-          enable: false,
         },
         {
           key: 20,
@@ -1550,7 +1533,6 @@
             },
           ],
           snapshotUrls: "https://i.gkd.li/import/12749276",
-          enable: false,
         },
         {
           key: 32,
@@ -1562,7 +1544,6 @@
             },
           ],
           snapshotUrls: "https://i.gkd.li/import/12769137",
-          enable: false,
         },
         {
           key: 33,
@@ -1605,7 +1586,6 @@
         },
         {
           key: 7,
-          enable: false,
           fastQuery: true,
           name: "全屏广告-设置无声进入抖音",
           desc: "点击[拒绝]",
@@ -1643,7 +1623,6 @@
           ],
         },
         {
-          enable: false,
           key: 12,
           name: "全屏广告-休息提醒",
           fastQuery: true,
@@ -1984,7 +1963,6 @@
             },
           ],
           snapshotUrls: "https://i.gkd.li/import/13228520",
-          enable: false,
         },
       ],
     },
@@ -2142,7 +2120,6 @@
               ],
             },
           ],
-          enable: false,
         },
         {
           key: 2,
@@ -2155,7 +2132,6 @@
               snapshotUrls: "https://i.gkd.li/import/13546292",
             },
           ],
-          enable: false,
         },
         {
           key: 3,
@@ -2169,10 +2145,8 @@
             },
           ],
           snapshotUrls: "https://i.gkd.li/import/13546292",
-          enable: false,
         },
         {
-          enable: false,
           key: 4,
           name: "局部广告-底部横幅广告",
           rules: [
@@ -2193,7 +2167,6 @@
               snapshotUrls: "https://i.gkd.li/i/12667814",
             },
           ],
-          enable: false,
         },
         {
           key: 3,
@@ -2205,7 +2178,6 @@
               snapshotUrls: "https://i.gkd.li/i/13546292",
             },
           ],
-          enable: false,
         },
         {
           key: 4,
@@ -2218,7 +2190,6 @@
               snapshotUrls: "https://i.gkd.li/i/13587206",
             },
           ],
-          enable: false,
         },
         {
           key: 5,
@@ -2239,7 +2210,6 @@
               ],
             },
           ],
-          enable: false,
         },
         {
           key: 6,
@@ -2255,7 +2225,6 @@
               ],
             },
           ],
-          enable: false,
         },
         {
           key: 7,
@@ -2269,7 +2238,6 @@
             },
           ],
           snapshotUrls: "https://i.gkd.li/import/13546292",
-          enable: false,
         },
       ],
     },
@@ -2399,7 +2367,6 @@
               snapshotUrls: "https://i.gkd.li/import/12727278",
             },
           ],
-          enable: false,
         },
         {
           key: 2,
@@ -2419,7 +2386,6 @@
               snapshotUrls: "https://i.gkd.li/import/13070974",
             },
           ],
-          enable: false,
         },
         {
           key: 9,
@@ -2436,7 +2402,6 @@
               snapshotUrls: "https://i.gkd.li/import/12695699",
             },
           ],
-          enable: false,
         },
         {
           key: 10,
@@ -2452,10 +2417,8 @@
             },
           ],
           snapshotUrls: "https://i.gkd.li/import/13634882",
-          enable: false,
         },
         {
-          enable: false,
           key: 11,
           name: "权限提示-访问位置请求弹窗",
           desc: "自动点击【不允许】。默认关闭，请手动开启",
@@ -2471,7 +2434,6 @@
           ],
         },
         {
-          enable: false,
           key: 12,
           name: "通知提示-开启消息通知弹窗",
           desc: "默认关闭，请手动开启",
@@ -2499,7 +2461,6 @@
               snapshotUrls: "https://i.gkd.li/import/13440341",
             },
           ],
-          enable: false,
         },
         {
           key: 14,
@@ -2513,13 +2474,11 @@
             },
           ],
           snapshotUrls: "https://i.gkd.li/import/13440341",
-          enable: false,
         },
         {
           key: 2,
           name: "分段广告-支付完成界面广告卡片",
           desc: "关闭支付完成页面底部的广告卡片",
-          enable: false,
           activityIds: "com.unionpay.activity.react.UPActivityReactNative",
           rules: [
             {
@@ -2558,13 +2517,11 @@
               ],
             },
           ],
-          enable: false,
         },
         {
           key: 4,
           name: "全屏广告-各类全屏弹窗广告",
           desc: "点击关闭各类全屏弹窗广告，例如获得新勋章提示、我的页面广告弹窗、领取优惠弹窗",
-          enable: false,
           rules: [
             {
               key: 0,
@@ -2629,7 +2586,6 @@
               snapshotUrls: "https://i.gkd.li/import/13070974",
             },
           ],
-          enable: false,
         },
         {
           key: 8,
@@ -2662,7 +2618,6 @@
           enable: true,
         },
         {
-          enable: false,
           key: 11,
           name: "权限提示-访问位置请求弹窗",
           desc: "自动点击【不允许】。默认关闭，请手动开启",
@@ -2678,7 +2633,6 @@
           ],
         },
         {
-          enable: false,
           key: 12,
           name: "通知提示-开启消息通知弹窗",
           desc: "默认关闭，请手动开启",
@@ -3215,7 +3169,6 @@
           ],
         },
         {
-          enable: false,
           key: 1,
           name: "全屏广告-限时福利弹窗",
           rules: [
@@ -3265,7 +3218,6 @@
             "https://i.gkd.li/import/12642795",
             "https://i.gkd.li/import/13197877",
           ],
-          enable: false,
         },
         {
           key: 3,
@@ -3279,7 +3231,6 @@
               snapshotUrls: "https://i.gkd.li/import/13521702",
             },
           ],
-          enable: false,
         },
         {
           enable: false,
@@ -3307,7 +3258,6 @@
           ],
         },
         {
-          enable: false,
           key: 9,
           name: "全屏广告-各级页面-添加到首页弹窗",
           desc: "自动点击退出",
@@ -3336,10 +3286,8 @@
             },
           ],
           snapshotUrls: "https://i.gkd.li/import/12642813",
-          enable: false,
         },
         {
-          enable: false,
           key: 11,
           name: "全屏广告-视频页面-签到弹窗",
           activityIds: "com.taobao.tao.welcome.Welcome",
@@ -3373,7 +3321,6 @@
           enable: false,
         },
         {
-          enable: false,
           key: 13,
           name: "其他-小额免密支付弹窗",
           desc: "点击关闭",
@@ -3401,7 +3348,6 @@
           ],
         },
         {
-          enable: false,
           key: 15,
           name: "权限提示-开启悬浮窗权限",
           desc: "点击“否”",
@@ -3447,7 +3393,6 @@
               snapshotUrls: "https://i.gkd.li/import/13898735",
             },
           ],
-          enable: false,
         },
         {
           key: 3,
@@ -3529,7 +3474,6 @@
               snapshotUrls: "https://i.gkd.li/i/25658605",
             },
           ],
-          enable: false,
         },
         {
           key: 8,
@@ -3566,7 +3510,6 @@
           key: 13,
           name: "功能类-关闭支付相关推荐开通",
           desc: "关闭支付时的小额免密支付、花呗支付、先用后付等推荐开通提示",
-          enable: false,
           fastQuery: true,
           activityIds: "com.alipay.android.msp.ui.views.MspContainerActivity",
           rules: [
@@ -3596,7 +3539,6 @@
           key: 16,
           name: "全屏广告-花呗相关弹窗",
           desc: "关闭花呗升级及征信授权相关弹窗",
-          enable: false,
           fastQuery: true,
           actionMaximum: 1,
           resetMatch: "app",
@@ -3645,7 +3587,6 @@
             "https://i.gkd.li/import/12642795",
             "https://i.gkd.li/import/13197877",
           ],
-          enable: false,
         },
         {
           key: 17,
@@ -3657,7 +3598,6 @@
             },
           ],
           snapshotUrls: "https://i.gkd.li/import/12642813",
-          enable: false,
         },
         {
           key: 19,
@@ -3672,10 +3612,8 @@
               snapshotUrls: "https://i.gkd.li/import/15212029",
             },
           ],
-          enable: false,
         },
         {
-          enable: false,
           key: 1,
           name: "全屏广告-限时福利弹窗",
           rules: [
@@ -3738,7 +3676,6 @@
           ],
         },
         {
-          enable: false,
           key: 9,
           name: "全屏广告-各级页面-添加到首页弹窗",
           desc: "自动点击退出",
@@ -3758,7 +3695,6 @@
           ],
         },
         {
-          enable: false,
           key: 11,
           name: "功能类-视频页面-签到弹窗",
           activityIds: "com.taobao.tao.welcome.Welcome",
@@ -3770,7 +3706,6 @@
           snapshotUrls: "https://i.gkd.li/import/12642798",
         },
         {
-          enable: false,
           key: 13,
           name: "全屏广告-小额免密支付弹窗",
           desc: "点击关闭",
@@ -3784,7 +3719,6 @@
           snapshotUrls: "https://i.gkd.li/import/13438414",
         },
         {
-          enable: false,
           key: 14,
           name: "全屏广告-将小组件添加到手机桌面",
           desc: "点击取消",
@@ -3798,7 +3732,6 @@
           ],
         },
         {
-          enable: false,
           key: 15,
           name: "权限提示-开启悬浮窗权限",
           desc: "点击“否”",
@@ -4265,7 +4198,6 @@
             },
           ],
           snapshotUrls: "https://i.gkd.li/import/13538351",
-          enable: false,
         },
       ],
     },
@@ -4358,7 +4290,6 @@
             },
           ],
           snapshotUrls: "https://i.gkd.li/import/12745621",
-          enable: false,
         },
         {
           key: 2,
@@ -4370,7 +4301,6 @@
             },
           ],
           snapshotUrls: "https://i.gkd.li/import/12745621",
-          enable: false,
         },
       ],
     },
@@ -4663,7 +4593,6 @@
               ],
             },
           ],
-          enable: false,
         },
         {
           key: 2,
@@ -4676,7 +4605,6 @@
             },
           ],
           snapshotUrls: "https://i.gkd.li/import/13115121",
-          enable: false,
         },
         {
           key: 3,
@@ -4692,7 +4620,6 @@
             },
           ],
           snapshotUrls: "https://i.gkd.li/import/13178485",
-          enable: false,
         },
         {
           key: 4,
@@ -4706,13 +4633,11 @@
             },
           ],
           snapshotUrls: "https://i.gkd.li/import/13197868",
-          enable: false,
         },
         {
           key: 2,
           name: "全屏广告",
           desc: "关闭各类全屏广告弹窗，包括网页广告、免流弹窗和签到弹窗",
-          enable: false,
           fastQuery: true,
           rules: [
             {
@@ -4827,7 +4752,6 @@
             },
           ],
           snapshotUrls: "https://i.gkd.li/import/13115121",
-          enable: false,
         },
         {
           key: 9,
@@ -4843,7 +4767,6 @@
             },
           ],
           snapshotUrls: "https://i.gkd.li/import/13178485",
-          enable: false,
         },
         {
           key: 10,
@@ -4857,7 +4780,6 @@
             },
           ],
           snapshotUrls: "https://i.gkd.li/import/13197868",
-          enable: false,
         },
       ],
     },
@@ -5627,7 +5549,6 @@
           ],
         },
         {
-          enable: false,
           key: 1,
           name: "局部广告-消息页面-顶部广告",
           desc: "规则误触,待修复,需要快照准确定位",
@@ -5657,7 +5578,6 @@
           ],
         },
         {
-          enable: false,
           key: 2,
           name: "分段广告-好友动态-广告卡片",
           rules: [
@@ -5739,10 +5659,8 @@
               snapshotUrls: "https://i.gkd.li/import/12708844",
             },
           ],
-          enable: false,
         },
         {
-          enable: false,
           key: 4,
           name: "局部广告-顶部SVIP广告",
           desc: "消息界面-搜索框和消息记录之间的广告卡片,点击关闭右侧x",
@@ -5761,7 +5679,6 @@
           ],
         },
         {
-          enable: false,
           key: 5,
           name: "局部广告-好友热播",
           desc: "好友动态中的好友热播，自动选择“减少好友热播” - 默认关闭",
@@ -5854,7 +5771,6 @@
             },
           ],
           snapshotUrls: "https://i.gkd.li/import/12914734",
-          enable: false,
         },
         {
           enable: false,
@@ -5913,7 +5829,6 @@
           ],
         },
         {
-          enable: false,
           key: 12,
           name: "局部广告-QQ小世界评论区广告",
           desc: "点击广告-弹出原因框-关闭此条广告",
@@ -5951,7 +5866,6 @@
               ],
             },
           ],
-          enable: false,
         },
         {
           key: 14,
@@ -6052,10 +5966,8 @@
             "https://i.gkd.li/import/12914978",
             "https://i.gkd.li/import/12914886",
           ],
-          enable: false,
         },
         {
-          enable: false,
           key: 15,
           name: "局部广告-好友动态-为你推荐",
           quickFind: true,
@@ -6098,10 +6010,8 @@
             "https://i.gkd.li/import/13386719",
             "https://i.gkd.li/import/13459507",
           ],
-          enable: false,
         },
         {
-          enable: false,
           key: 19,
           name: "全屏广告-内测邀请弹窗",
           quickFind: true,
@@ -6115,7 +6025,6 @@
           ],
         },
         {
-          enable: false,
           key: 20,
           name: "局部广告-钱包-卡片广告",
           quickFind: true,
@@ -6150,13 +6059,11 @@
               snapshotUrls: "https://i.gkd.li/import/13797876",
             },
           ],
-          enable: false,
         },
         {
           key: 2,
           name: "分段广告-广告卡片菜单",
           desc: "通过广告卡片菜单关闭好友动态、小世界评论区和钱包场景中的广告",
-          enable: false,
           rules: [
             {
               key: 0,
@@ -6302,7 +6209,6 @@
           key: 3,
           name: "全屏广告-弹窗广告",
           desc: "关闭各种场景下的全屏弹窗广告，包括频道页面、钱包页面、黄钻页面等",
-          enable: false,
           rules: [
             {
               key: 0,
@@ -6399,7 +6305,6 @@
           key: 5,
           name: "分段广告-动态页[好友热播/为你推荐]",
           desc: "点击并关闭好友热播和推荐内容",
-          enable: false,
           fastQuery: true,
           activityIds: [
             "com.qzone.reborn.feedx.activity.QZoneFriendFeedXActivity",
@@ -6542,7 +6447,6 @@
               snapshotUrls: "https://i.gkd.li/import/12708844",
             },
           ],
-          enable: false,
         },
         {
           key: 11,
@@ -6582,7 +6486,6 @@
           key: 13,
           name: "开屏广告-QQ小程序开屏广告",
           desc: "点击跳过QQ小程序的开屏广告",
-          enable: false,
           fastQuery: true,
           actionMaximum: 1,
           priorityTime: 10000,
@@ -6609,7 +6512,6 @@
           key: 23,
           name: "分段广告-天气页卡片广告",
           desc: "点击关闭-点击关闭此条广告",
-          enable: false,
           activityIds: [
             "com.tencent.mobileqq.activity.QPublicFragmentActivity",
             "com.tencent.mobileqq.activity.QQBrowserActivity",
@@ -6647,7 +6549,6 @@
           key: 26,
           name: "全屏广告-个人主页广告",
           desc: "点击关闭",
-          enable: false,
           rules: [
             {
               key: 0,
@@ -6750,7 +6651,6 @@
             },
           ],
           snapshotUrls: "https://i.gkd.li/import/12914734",
-          enable: false,
         },
         {
           key: 24,
@@ -6851,7 +6751,6 @@
             "https://i.gkd.li/import/12914978",
             "https://i.gkd.li/import/12914886",
           ],
-          enable: false,
         },
         {
           key: 25,
@@ -6865,13 +6764,11 @@
               snapshotUrls: "https://i.gkd.li/import/13797876",
             },
           ],
-          enable: false,
         },
         {
           key: 26,
           name: "分段广告-好友动态广告卡片",
           desc: "关闭好友动态中的广告卡片",
-          enable: false,
           fastQuery: true,
           activityIds: [
             "com.qzone.reborn.feedpro.activity.QzoneFriendFeedProActivity",
@@ -6927,7 +6824,6 @@
           key: 33,
           name: "分段广告-QQ小世界评论区广告",
           desc: "点击广告-弹出原因框-关闭此条广告",
-          enable: false,
           activityIds: [
             "com.tencent.mobileqq.activity.SplashActivity",
             "com.tencent.biz.qqcircle.activity.QCircleFolderActivity",
@@ -6949,7 +6845,6 @@
           key: 34,
           name: "分段广告-钱包页卡片广告",
           desc: "点击关闭钱包页面的卡片广告",
-          enable: false,
           fastQuery: true,
           activityIds: [
             "com.tencent.mobileqq.activity.SplashActivity",
@@ -6983,7 +6878,6 @@
           key: 37,
           name: "分段广告-空友爱看内的广告",
           desc: "点击[广告],点击[关闭这条],点击[直接关闭]",
-          enable: false,
           fastQuery: true,
           activityIds: "com.qzone.reborn.base.QZoneShellActivity",
           rules: [
@@ -7017,7 +6911,6 @@
           ],
         },
         {
-          enable: false,
           key: 1,
           name: "局部广告-消息页面-顶部广告",
           desc: "规则误触,待修复,需要快照准确定位",
@@ -7047,7 +6940,6 @@
           ],
         },
         {
-          enable: false,
           key: 4,
           name: "局部广告-顶部SVIP广告",
           desc: "消息界面-搜索框和消息记录之间的广告卡片,点击关闭右侧x",
@@ -7066,7 +6958,6 @@
           ],
         },
         {
-          enable: false,
           key: 5,
           name: "局部广告-好友热播",
           desc: "好友动态中的好友热播，自动选择“减少好友热播” - 默认关闭",
@@ -7107,7 +6998,6 @@
           snapshotUrls: "https://i.gkd.li/import/12855441",
         },
         {
-          enable: false,
           key: 12,
           name: "局部广告-QQ小世界评论区广告",
           desc: "点击广告-弹出原因框-关闭此条广告",
@@ -7129,7 +7019,6 @@
           ],
         },
         {
-          enable: false,
           key: 15,
           name: "局部广告-好友动态-为你推荐",
           fastQuery: true,
@@ -7158,7 +7047,6 @@
           ],
         },
         {
-          enable: false,
           key: 19,
           name: "全屏广告-内测邀请弹窗",
           fastQuery: true,
@@ -7172,7 +7060,6 @@
           ],
         },
         {
-          enable: false,
           key: 20,
           name: "全屏广告-钱包-卡片广告",
           fastQuery: true,
@@ -8559,7 +8446,6 @@
           ],
         },
         {
-          enable: false,
           key: 12,
           name: "分段广告-朋友圈广告[英文]",
           desc: "点击广告卡片右上角[Sponsored],直接关闭/出现菜单点击[Close the ad],确认关闭",
@@ -8609,7 +8495,6 @@
               snapshotUrls: "https://i.gkd.li/import/13791202",
             },
           ],
-          enable: false,
         },
         {
           enable: false,
@@ -8632,7 +8517,6 @@
           snapshotUrls: "https://i.gkd.li/import/13065462",
         },
         {
-          enable: false,
           key: 3,
           name: "功能类-第三方APP申请使用授权弹窗",
           desc: "自动点击允许,但由于此界面可以额外新建昵称头像,默认不启用",
@@ -8687,7 +8571,6 @@
           ],
         },
         {
-          enable: false,
           key: 6,
           name: "分段广告-订阅号文章广告",
           desc: "⚠ 此规则有概率误触。自动点击关闭按钮，必须同时启用【订阅号文章广告反馈】规则",
@@ -8722,7 +8605,6 @@
           ],
         },
         {
-          enable: false,
           key: 8,
           name: "分段广告-订阅号文章广告反馈",
           desc: "⚠ 此规则有概率误触。自动点击反馈理由，配合【订阅号文章广告】规则使用",
@@ -8782,10 +8664,8 @@
               ],
             },
           ],
-          enable: false,
         },
         {
-          enable: false,
           key: 13,
           name: "全屏广告-提瓦特助手小程序-弹窗广告",
           activityIds: "com.tencent.mm.plugin.appbrand.ui.AppBrandUI",
@@ -8809,7 +8689,6 @@
           ],
         },
         {
-          enable: false,
           key: 14,
           name: "分段广告-小程序-内部广告",
           activityIds: [
@@ -8853,7 +8732,6 @@
           ],
         },
         {
-          enable: false,
           key: 16,
           name: "全屏广告-小程序-京东购物",
           desc: "低价包邮广告",
@@ -9021,7 +8899,6 @@
           key: 10,
           name: "全屏广告-小程序部分通用广告",
           desc: "包括部分开屏广告，弹窗广告等",
-          enable: false,
           matchTime: 10000,
           activityIds: [
             "com.tencent.mm.plugin.appbrand.ui.AppBrandUI",
@@ -9095,7 +8972,6 @@
           key: 21,
           name: "分段广告-订阅号消息页面广告",
           desc: "自动点击“x”",
-          enable: false,
           activityIds: [
             ".plugin.brandservice.ui.flutter.BizFlutterTLFlutterViewActivity",
           ],
@@ -9284,7 +9160,6 @@
           key: 4,
         },
         {
-          enable: false,
           key: 1,
           name: "局部广告-消息列表上方广告",
           quickFind: true,
@@ -9335,7 +9210,6 @@
           ],
         },
         {
-          enable: false,
           key: 4,
           name: "更新提示-版本更新弹窗",
           quickFind: true,
@@ -9385,7 +9259,6 @@
               snapshotUrls: "https://i.gkd.li/import/13325125",
             },
           ],
-          enable: false,
         },
         {
           key: 6,
@@ -9401,7 +9274,6 @@
               snapshotUrls: "https://i.gkd.li/import/13772151",
             },
           ],
-          enable: false,
         },
       ],
     },
@@ -9475,7 +9347,6 @@
             },
           ],
           snapshotUrls: "https://i.gkd.li/import/12726961",
-          enable: false,
         },
         {
           key: 1,
@@ -9497,7 +9368,6 @@
               ],
             },
           ],
-          enable: false,
         },
         {
           key: 3,
@@ -9714,7 +9584,6 @@
         {
           key: 1,
           name: "全屏广告-弹窗广告",
-          enable: false,
           activityIds: "com.icbc.activity.main.MainActivity",
           rules: [
             {
@@ -10530,7 +10399,6 @@
           ],
         },
         {
-          enable: false,
           key: 0,
           name: "更新提示-关闭花呗升级弹窗",
           actionMaximum: 1,
@@ -10570,7 +10438,6 @@
           ],
         },
         {
-          enable: false,
           key: 1,
           name: "权限提示-定位提示-请求定位权限弹窗",
           quickFind: true,
@@ -10604,7 +10471,6 @@
               snapshotUrls: "https://i.gkd.li/import/13669620",
             },
           ],
-          enable: false,
         },
         {
           enable: false,
@@ -10641,13 +10507,11 @@
               snapshotUrls: "https://i.gkd.li/import/13763315",
             },
           ],
-          enable: false,
         },
         {
           key: 0,
           name: "通知提示-关闭花呗,借呗,还款升级,推荐等弹窗",
           desc: "关闭支付成功后的升级、开通、推荐等弹窗",
-          enable: false,
           ignoreGlobalGroupMatch: true,
           actionMaximum: 1,
           resetMatch: "app",
@@ -10732,7 +10596,6 @@
           key: 4,
           name: "全屏广告-设置支付宝小组件",
           desc: "关闭支付宝小组件设置提示和推荐",
-          enable: false,
           rules: [
             {
               key: 0,
@@ -10762,7 +10625,6 @@
           key: 10,
           name: "分段广告-小程序-12306",
           desc: "关闭12306小程序界面的推广广告",
-          enable: false,
           activityIds: "com.alipay.mobile.nebulax.xriver.activity.XRiverActivity",
           rules: [
             {
@@ -10783,7 +10645,6 @@
           key: 13,
           name: "分段广告-出行扫码广告",
           desc: "关闭扫码出行页面的推广广告",
-          enable: false,
           fastQuery: true,
           activityIds: "com.alipay.android.phone.wallet.aptrip.ui.activity.result.ResultPageActivityV2",
           rules: [
@@ -10848,7 +10709,6 @@
               snapshotUrls: "https://i.gkd.li/import/13669620",
             },
           ],
-          enable: false,
         },
         {
           key: 27,
@@ -10870,10 +10730,8 @@
               snapshotUrls: "https://i.gkd.li/import/13763315",
             },
           ],
-          enable: false,
         },
         {
-          enable: false,
           key: 1,
           name: "权限提示-定位提示-请求定位权限弹窗",
           fastQuery: true,
@@ -11116,7 +10974,6 @@
               snapshotUrls: "https://i.gkd.li/import/13379426",
             },
           ],
-          enable: false,
         },
         {
           enable: false,
@@ -11147,7 +11004,6 @@
           enable: false,
         },
         {
-          enable: false,
           key: 11,
           name: "全屏广告-首页-签到卡片",
           desc: "点击【x】",
@@ -11167,7 +11023,6 @@
           ],
         },
         {
-          enable: false,
           key: 12,
           name: "全屏广告-加油页面-优惠券弹窗",
           activityIds: "com.autonavi.map.activity.NewMapActivity",
@@ -11184,7 +11039,6 @@
           key: 10,
           name: "通知提示-地图横条广告",
           desc: "关闭地图页面的横条广告和弹窗提示",
-          enable: false,
           ignoreGlobalGroupMatch: true,
           fastQuery: true,
           activityIds: "com.autonavi.map.activity.NewMapActivity",
@@ -11207,7 +11061,6 @@
           key: 12,
           name: "全屏广告-广告弹窗",
           desc: "关闭欢迎弹窗、签到弹窗和加油优惠券弹窗",
-          enable: false,
           fastQuery: true,
           activityIds: "com.autonavi.map.activity.NewMapActivity",
           rules: [
@@ -11252,7 +11105,6 @@
             },
           ],
           snapshotUrls: "https://i.gkd.li/import/12642830",
-          enable: false,
         },
         {
           enable: false,
@@ -11275,7 +11127,6 @@
           ],
         },
         {
-          enable: false,
           key: 12,
           name: "全屏广告-加油页面-优惠券弹窗",
           activityIds: "com.autonavi.map.activity.NewMapActivity",
@@ -11596,7 +11447,6 @@
               ],
             },
           ],
-          enable: false,
         },
         {
           key: 1,
@@ -11609,7 +11459,6 @@
               matches: "[text=`立即更新`] - [text=`取消`]",
             },
           ],
-          enable: false,
         },
         {
           key: 3,
@@ -11628,7 +11477,6 @@
           key: 0,
           name: "分段广告-卡片广告",
           desc: "关闭信息流中的卡片广告",
-          enable: false,
           matchRoot: true,
           fastQuery: true,
           activityIds: [
@@ -11757,7 +11605,6 @@
               snapshotUrls: "https://i.gkd.li/i/19643150",
             },
           ],
-          enable: false,
         },
         {
           key: 8,
@@ -11816,7 +11663,6 @@
               ],
             },
           ],
-          enable: false,
         },
         {
           key: 3,
@@ -12346,7 +12192,6 @@
             },
           ],
           snapshotUrls: "https://i.gkd.li/import/13546173",
-          enable: false,
         },
         {
           key: 2,
@@ -12437,7 +12282,6 @@
             "https://i.gkd.li/import/12865481",
             "https://i.gkd.li/import/12865488",
           ],
-          enable: false,
         },
         {
           key: 2,
@@ -12635,7 +12479,6 @@
             "https://i.gkd.li/import/12647000",
             "https://i.gkd.li/import/13360282",
           ],
-          enable: false,
         },
         {
           key: 3,
@@ -12675,7 +12518,6 @@
               snapshotUrls: "https://i.gkd.li/import/13402782",
             },
           ],
-          enable: false,
         },
         {
           enable: false,
@@ -12800,7 +12642,6 @@
               ],
             },
           ],
-          enable: false,
         },
       ],
     },
@@ -12857,10 +12698,8 @@
               ],
             },
           ],
-          enable: false,
         },
         {
-          enable: false,
           key: 1,
           name: "更新提示-设备固件升级提示弹窗",
           activityIds: "com.xiaomi.smarthome.framework.plugin.rn.PluginRNActivity",
@@ -12893,7 +12732,6 @@
               snapshotUrls: "https://i.gkd.li/i/29299389",
             },
           ],
-          enable: false,
         },
         {
           key: 3,
@@ -12907,10 +12745,8 @@
               ],
             },
           ],
-          enable: false,
         },
         {
-          enable: false,
           key: 1,
           name: "全屏广告-设备固件升级提示弹窗",
           activityIds: "com.xiaomi.smarthome.framework.plugin.rn.PluginRNActivity",
@@ -13239,7 +13075,6 @@
               ],
             },
           ],
-          enable: false,
         },
         {
           key: 1,
@@ -13255,7 +13090,6 @@
               ],
             },
           ],
-          enable: false,
         },
       ],
     },
